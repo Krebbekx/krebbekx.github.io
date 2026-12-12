@@ -4,7 +4,7 @@
  <title>Julius P. J. Krebbekx</title>
  <link href="http://localhost:4000//atom.xml" rel="self"/>
  <link href="http://localhost:4000//"/>
- <updated>2026-05-03T15:13:44+02:00</updated>
+ <updated>2026-12-11T17:20:18-10:00</updated>
  <id>http://localhost:4000</id>
  <author>
    <name>Julius P. J. Krebbekx</name>
@@ -15,7 +15,7 @@
  <entry>
    <title>New website</title>
    <link href="http://localhost:4000/2025/05/25/start-webpage/"/>
-   <updated>2025-05-25T00:00:00+02:00</updated>
+   <updated>2025-05-25T00:00:00-10:00</updated>
    <id>http://localhost:4000//2025/05/25/start-webpage</id>
    <content type="html">&lt;p&gt;First post on my new website! The first version of my webpage was coded from scratch using HTML and CSS (and tiny bits of JS for MathJax etc.). However, I quickly realized that it was cumbersome to write everything in HTML, and make the site prettier and more user-friendly using CSS tricks.&lt;/p&gt;
 

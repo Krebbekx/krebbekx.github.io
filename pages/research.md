@@ -40,16 +40,16 @@ In our recent paper [7], we develop a complete and mathematically rigorous frame
 
 [2] Chaffey, Thomas, Fulvio Forni, and Rodolphe Sepulchre. "Scaled relative graphs for system analysisn," in _2021 60th IEEE Conference on Decision and Control (CDC),_ 2021.
 
-[3] J. P. J. Krebbekx, R. Tóth, and A. Das, "Scaled Relative Graph Analysis of Lur'e Systems and the Generalized Circle Criterion," in _2025 European Control Conference (ECC)_, 2025. ([arXiv link](https://arxiv.org/abs/2411.18318)).
+[3] J. P. J. Krebbekx, R. Tóth, and A. Das, "Scaled Relative Graph Analysis of Lur'e Systems and the Generalized Circle Criterion," in _Proc. of the 2025 European Control Conference_, 2025. ([arXiv link](https://arxiv.org/abs/2411.18318)).
 
-[4] J. P. J. Krebbekx, R. Tóth, and A. Das, "Scaled Relative Graph Analysis of General Interconnections of SISO Nonlinear Systems." arXiv preprint arXiv:2507.15564 ([arXiv link](https://arxiv.org/abs/2507.15564)), 2025.
+[4] J. P. J. Krebbekx, R. Tóth, and A. Das, "On the Nyquist Criterion and the Scaled Relative Graph for SISO systems: A Generalized Circle Criterion." arXiv preprint arXiv:2507.15564 ([arXiv link](https://arxiv.org/abs/2507.15564)), 2025 (updated 2026).
 
 [5] J. P. J. Krebbekx, R. Tóth, and A. Das, "Reset Controller Analysis and Design for Unstable Linear Plants using Scaled Relative Graphs." arXiv preprint arXiv:2506.13518 ([arXiv link](https://arxiv.org/abs/2506.13518v2)), 2025.
 
-[6] J. P. J. Krebbekx, R. Tóth, and A. Das, "Nonlinear Bandwidth and Bode Diagrams based on Scaled Relative Graphs," in _2025 IEEE 64th Conference on Decision and Control (CDC),_ 2025. ([arXiv link](https://arxiv.org/abs/2504.01585)).
+[6] J. P. J. Krebbekx, R. Tóth, and A. Das, "Nonlinear Bandwidth and Bode Diagrams based on Scaled Relative Graphs," in _Proc. of the IEEE 64th IEEE Conference on Decision and Control,_ 2025. ([arXiv link](https://arxiv.org/abs/2504.01585)).
 
 [7] J. P. J. Krebbekx, R. Tóth, and A. Das, "Analysis of Non-Square Nonlinear MIMO Systems using Scaled Relative Graphs." arXiv preprint arXiv:2507.16513 ([arXiv link](https://arxiv.org/abs/2507.16513)), 2025 (updated 2026).
 
 [8] Chen, Chao, Sei Zhen Khong, and Rodolphe Sepulchre (2025). "Soft and Hard Scaled Relative Graphs for Nonlinear Feedback Stability."
 
-[9] J. P. J. Krebbekx, E. Baron-Prada, R. Tóth, and A. Das, "Computing the Hard Scaled Relative Graph of LTI Systems." arXiv preprint arXiv:2511.17297 ([arXiv link](https://arxiv.org/abs/2511.17297)), 2025.
+[9] J. P. J. Krebbekx, E. Baron-Prada, R. Tóth, and A. Das, "Computing the Hard Scaled Relative Graph of Square LTI Systems."  in _Proc. of the IEEE 65th IEEE Conference on Decision and Control,_ 2026. ([arXiv link](https://arxiv.org/abs/2511.17297)).
