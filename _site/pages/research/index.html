@@ -141,19 +141,19 @@
 
 <p>My PhD project is about developing tools to <em>shape the performance of nonlinear control systems</em>. In the case of Linear and Time-Invariant (LTI) systems, characterizing stability is done in terms of poles/eigenvalues. Additionally, engineers have access to an intuitive description of the <em>performance</em>, or desired behavior, in terms of the frequency-domain.</p>
 
-<p>When systems are non-linear (NL), both the characterization of stability and the frequency-domain description of performance is lost. Most research on NL control systems focuses solely on <em>stability</em>, since this is often a very hard property to study. Therefore, the aspect of <em>performance</em> is not even touched upon in most cases.</p>
+<p>When systems are non-linear (NL), both the characterization of stability and the frequency-domain description of performance is lost. Most research on NL control systems focuses solely on <em>stability</em>, since this is often already hard enough. This leaves the aspect of <em>performance</em> not even touched upon in most cases.</p>
 
 <h1 id="my-work">My Work</h1>
 
 <p>The starting point of my work a set of tools that engineers use for LTI systems: the Bode and Nyquist diagram. Because of the unreasonable effectiveness of these tools in practice, my aim is to provide practical versions of these for NL systems.</p>
 
-<p>The main modern tool I use is the Scaled Relative Graph (SRG) [1], which can be seen as a generalization of the spectrum of an operator. Chaffey et al. [2] took notice of this development in monotone operator theory and applied it to the analysis of feedback systems.</p>
+<p>A modern tool I used a lot so far is the Scaled Relative Graph (SRG) [1], which can be seen as a generalization of the spectrum of an operator. Chaffey et al. [2] took notice of this development in monotone operator theory and applied it to the analysis of feedback systems. Recently, I also took up interest in the framework of Integral Quadratic Constraints (IQCs), which can sometimes be used as an alternative (and more established) computational route, as opposed to SRGs.</p>
 
 <h2 id="analysis-of-unstable-systems">Analysis of Unstable Systems</h2>
 
 <p>As pointed out in [2], the SRG has an intimate connection to the Nyquist diagram of a stable LTI system, and offers the same graphical interpretation of slope-restricted nonlinearities as the circle criterion. Our first work [3] shows how to apply SRG analysis to <strong>unstable</strong> LTI systems in the loop. A corollary of [3] is that SRG analysis fully reproduces the circle criterion, gives $L_2$-gain bounds, and generalizes the circle criterion by including dynamic nonlinearities.</p>
 
-<p>The conference paper [3] is extended to a full journal paper in [4], where the analysis of unstable systems is extended to <em>arbitrary</em> interconnections of systems, thus going beyond the Lur’e system which was the focus of [3]. Additionally, we show in [5] how the tools in [3] may be used to design reset/hybrid controllers for <em>unstable</em> open-loop plants.</p>
+<p>The conference paper [3] is extended to a full journal paper in [4], where the analysis of unstable systems is extended beyond Lur’e systems. Moreover, in [4] we develop the mathematical connection between the Nyquist diagram and the SRG. Additionally, we show in [5] how the tools in [3] may be used to design reset/hybrid controllers for <em>unstable</em> open-loop plants.</p>
 
 <p>An alternative and more general way to study unstable systems using SRG-based methods is through the so-called <em>hard SRG</em> [8]. In [9], we develop a method to exactly compute the hard SRG of real rational transfer matrices. We also prove that in the SISO case, the hard SRG is identical to the extended SRG from [3]. In [9], we also discuss the hard SRG as surrogate for MIMO Nyquist criteria, and show how it can be used for graphical controller tuning.</p>
 
@@ -161,11 +161,13 @@
 
 <p>Where [3],[4] extend the range of applicability of SRG stability analysis by leveraging the Nyquist stability criterion, our second work [6] aims to extend the Bode diagram to NL systems. We leverage the property that many nonlinear systems preserve the periodicity of the input to compute <strong>frequency-dependent gain bounds</strong>. By plotting these bounds as magnitudes as function of frequency, one obtains a <em>nonlinear Bode plot</em>. These NL Bode plots can be made for open-loop and closed-loop systems, which allows for the definition of the corresponding <em>bandwidths</em> as well.</p>
 
+<p>The Bode diagrams defined in [6] to multivariable systems, which may include multiple nonlinearities. We also develop computational tools based on IQCs, instead of SRGs in [6]. The theory is demonstrated on an experimental setup as well, which closes the theory-practice gap for the nonlinear Bode diagram as a control engineering tool!</p>
+
 <h2 id="multivariable-nonlinear-systems">Multivariable Nonlinear Systems</h2>
 
 <p>From the control theory perspective, all works mentioned before [2-6] focus on systems with one input and one output. Extending the method to multivariable systems, also known as <em>Multiple-Input Multiple-Output</em> (MIMO) systems, is not so hard in the square case, i.e. systems having the same amount of inputs as outputs. In the non-square case, however, it was not known how to do this at all.</p>
 
-<p>In our recent paper [7], we develop a complete and mathematically rigorous framework for non-approximative stability and $L_2$-gain analysis for multivariable nonlinear systems, which may be non-square. We develop both the incremental and non-incremental theory, where the former provides additional well-posedness guarantees. One can view [7] as a generalization of the internal stability, well-posedness and $H_\infty$-norm computations that form the cornerstone of modern robust control design.</p>
+<p>In our recent paper [7], we develop a complete and mathematically rigorous framework for non-approximative stability and $L_2$-gain analysis for multivariable nonlinear systems, which may be non-square. We develop both the incremental and non-incremental theory, where the former provides additional well-posedness guarantees. One can view [7] as a generalization of the internal stability, well-posedness and $H_\infty$-norm computations that form the cornerstone of modern robust control design. In this paper, we also show precisely what the benefits of non-square analysis are in the SRG context.</p>
 
 <h2 id="references">References</h2>
 
@@ -186,6 +188,8 @@
 <p>[8] Chen, Chao, Sei Zhen Khong, and Rodolphe Sepulchre (2025). “Soft and Hard Scaled Relative Graphs for Nonlinear Feedback Stability.”</p>
 
 <p>[9] J. P. J. Krebbekx, E. Baron-Prada, R. Tóth, and A. Das, “Computing the Hard Scaled Relative Graph of Square LTI Systems.”  in <em>Proc. of the IEEE 65th IEEE Conference on Decision and Control,</em> 2026. (<a href="https://arxiv.org/abs/2511.17297">arXiv link</a>).</p>
+
+<p>[10] J. P. J. Krebbekx, R. Tóth, and A. Das, “Nonlinear Bode Diagrams for MIMO Systems via IQCs and the Generalized KYP Lemma.” arXiv preprint arXiv:2611.39593 (<a href="https://arxiv.org/abs/2611.39593">arXiv link</a>), 2026.</p>
 
 </div>
 
