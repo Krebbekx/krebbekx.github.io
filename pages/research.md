@@ -27,7 +27,7 @@ An alternative and more general way to study unstable systems using SRG-based me
 
 Where [3],[4] extend the range of applicability of SRG stability analysis by leveraging the Nyquist stability criterion, our second work [6] aims to extend the Bode diagram to NL systems. We leverage the property that many nonlinear systems preserve the periodicity of the input to compute **frequency-dependent gain bounds**. By plotting these bounds as magnitudes as function of frequency, one obtains a _nonlinear Bode plot_. These NL Bode plots can be made for open-loop and closed-loop systems, which allows for the definition of the corresponding _bandwidths_ as well. 
 
-The Bode diagrams defined in [6] to multivariable systems, which may include multiple nonlinearities. We also develop computational tools based on IQCs, instead of SRGs in [6]. The theory is demonstrated on an experimental setup as well, which closes the theory-practice gap for the nonlinear Bode diagram as a control engineering tool!
+The Bode diagrams defined in [6] is generalized to multivariable systems in [10], which may include multiple nonlinearities. We also develop computational tools based on IQCs in [10], instead of SRGs in [6]. In [10], the proposed theory is demonstrated on an experimental setup as well, which closes the theory-practice gap for the nonlinear Bode diagram as a control engineering tool!
 
 ## Multivariable Nonlinear Systems
 
